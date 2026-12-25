@@ -6,9 +6,9 @@ window.PROFILE = {
   name: "Luis Machado",
   highlight: "Machado",
   initials: "LM",
-  title: "Luis Machado | Compras Indiretos & Suporte em Informática",
-  role: "Compras Indiretos | Técnico em Manutenção e Suporte em Informática | Cursando Engenharia da Computação",
-  bio: "Atuo com compras indiretos e suporte técnico em manutenção e informática, enquanto curso Engenharia da Computação. Baseado em Contagem, Minas Gerais.",
+  title: "Luis Machado | Compras Indireitas & Suporte em Informática",
+  role: "Compras Indireitas | Técnico em Manutenção e Suporte em Informática | Cursando Engenharia da Computação",
+  bio: "Atuo com compras indireitas e suporte técnico em manutenção e informática, enquanto curso Engenharia da Computação. Baseado em Contagem, Minas Gerais.",
   avatar: "",            // Adicione "img/home/avatar.jpg" se quiser foto
   favicon: "",           // Gerado automaticamente com as iniciais LM
   accent: "#512BD4",     // Pode trocar pela cor preferida dele
