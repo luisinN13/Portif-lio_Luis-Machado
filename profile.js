@@ -1,6 +1,6 @@
-/* Dados de Luis Machado Ã¢â‚¬â€ baseados no PDF do perfil:
+﻿/* Dados de Luis Machado — baseados no PDF do perfil:
    https://www.linkedin.com/in/luis-machado-a4b124327/
-   Edite os campos abaixo; o que ficar vazio nÃƒÂ£o aparece no site. */
+   Campos não presentes no perfil ficam vazios de propósito. */
 
 window.PROFILE = {
   name: "Luis Machado",
@@ -9,25 +9,25 @@ window.PROFILE = {
   title: "Luis Machado | Compras Indiretos & Suporte em Informática",
   role: "Compras Indiretos | Técnico em Manutenção e Suporte em Informática | Cursando Engenharia da Computação",
   bio: "Atuo com compras indiretos e suporte técnico em manutenção e informática, enquanto curso Engenharia da Computação. Baseado em Contagem, Minas Gerais.",
-  avatar: "",            // Ex.: "img/home/avatar.jpg" depois de adicionar a foto
+  avatar: "",            // Adicione "img/home/avatar.jpg" se quiser foto
   favicon: "",           // Gerado automaticamente com as iniciais LM
   accent: "#512BD4",     // Pode trocar pela cor preferida dele
   accentDim: "#9B4F96",
-  resumeUrl: "Curriculo_Luis.pdf", // PDF do currículo do Luis
+  resumeUrl: "Curriculo_Luis.pdf", // Link do currículo (PDF) na pasta do projeto
   footerYear: 2026,
 
   socials: [
     { label: "LinkedIn", icon: "linkedin", url: "https://www.linkedin.com/in/luis-machado-a4b124327/" },
-    { label: "GitHub", icon: "github", url: "https://github.com/luisinN13" },
+    // { label: "GitHub", icon: "github", url: "https://github.com/usuario" },
     // { label: "E-mail", icon: "email", email: "email@exemplo.com", url: "" },
   ],
 
   about: {
     label: "Sobre mim",
-    title: "Entre a *tecnologia* e a *gestÃƒÂ£o*, construindo minha trajetÃƒÂ³ria",
+    title: "Entre a *tecnologia* e a *gestão*, construindo minha trajetória",
     paragraphs: [
-      "Sou profissional atuante em compras indiretos e suporte tÃƒÂ©cnico em manutenÃƒÂ§ÃƒÂ£o e informÃƒÂ¡tica, com experiÃƒÂªncia em ambientes corporativos em Contagem, Minas Gerais.",
-      "Atualmente curso Engenharia da ComputaÃƒÂ§ÃƒÂ£o no Centro UniversitÃƒÂ¡rio Una, unindo a prÃƒÂ¡tica do dia a dia com a formaÃƒÂ§ÃƒÂ£o tÃƒÂ©cnica para seguir evoluindo na ÃƒÂ¡rea de tecnologia.",
+      "Sou profissional atuante em compras indiretos e suporte técnico em manutenção e informática, com experiência em ambientes corporativos em Contagem, Minas Gerais.",
+      "Atualmente curso Engenharia da Computação no Centro Universitário Una, unindo a prática do dia a dia com a formação técnica para seguir evoluindo na área de tecnologia.",
     ],
     stats: [],
   },
@@ -35,41 +35,41 @@ window.PROFILE = {
   skillsSection: { label: "Tecnologias", title: "Stack & Ferramentas" },
   skills: [],            // Se ele mandar as ferramentas que usa, preenchemos aqui
 
-  experienceSection: { label: "Carreira", title: "ExperiÃƒÂªncia Profissional" },
+  experienceSection: { label: "Carreira", title: "Experiência Profissional" },
   experience: [
     {
-      date: "Ago 2025 Ã¢â‚¬â€œ Presente (1 ano 5 meses)",
+      date: "Ago 2025 — Presente (1 ano 5 meses)",
       role: "Compras",
       company: "ELST Consultoria",
       location: "Contagem, Minas Gerais, Brasil",
-      bullets: [],       // Podemos detalhar as atividades depois com a aprovaÃƒÂ§ÃƒÂ£o dele
+      bullets: [],       // Podemos detalhar as atividades depois com a aprovação dele
     },
     {
-      date: "Ago 2023 Ã¢â‚¬â€œ Ago 2025 (2 anos 1 mÃƒÂªs)",
-      role: "EstagiÃƒÂ¡rio",
+      date: "Ago 2023 — Ago 2025 (2 anos 1 mês)",
+      role: "Estagiário",
       company: "CNH",
       location: "Contagem, Minas Gerais, Brasil",
       bullets: [],
     },
   ],
 
-  educationSection: { label: "FormaÃƒÂ§ÃƒÂ£o", title: "FormaÃƒÂ§ÃƒÂ£o AcadÃƒÂªmica" },
+  educationSection: { label: "Formação", title: "Formação Acadêmica" },
   education: [
     {
       date: "Ago 2023",
-      role: "GraduaÃƒÂ§ÃƒÂ£o em Engenharia de ComputaÃƒÂ§ÃƒÂ£o",
-      company: "Centro UniversitÃƒÂ¡rio Una",
+      role: "Graduação em Engenharia de Computação",
+      company: "Centro Universitário Una",
       bullets: [],
     },
   ],
 
   projectsSection: { label: "Trabalhos", title: "Projetos em Destaque" },
-  projects: [],         // Sem projetos no perfil: seÃƒÂ§ÃƒÂ£o oculta automaticamente
+  projects: [],         // Sem projetos no perfil: seção oculta automaticamente
 
   contact: {
     label: "Fale comigo",
     title: "Vamos trabalhar juntos?",
-    formspree: "",       // Cole aqui um endpoint do Formspree se quiser o formulÃƒÂ¡rio
-    email: "",           // Ou o e-mail dele, que aparece como link quando nÃƒÂ£o hÃƒÂ¡ formulÃƒÂ¡rio
+    formspree: "",       // Cole aqui um endpoint do Formspree se quiser o formulário
+    email: "",           // Ou o e-mail dele, que aparece como link quando não há formulário
   },
 };
