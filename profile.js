@@ -13,7 +13,11 @@ window.PROFILE = {
   favicon: "",           // Gerado automaticamente com as iniciais LM
   accent: "#512BD4",     // Pode trocar pela cor preferida dele
   accentDim: "#9B4F96",
+<<<<<<< HEAD
   resumeUrl: "",         // ← COLE AQUI O LINK DO CURRÍCULO (Drive/PDF) quando tiver
+=======
+  resumeUrl: "Curriculo_Luis.pdf",
+>>>>>>> 17500bb (Adiciona curriculo e ativa botao de curriculo)
   footerYear: 2026,
 
   socials: [
