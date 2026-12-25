@@ -1,36 +1,39 @@
-/* Dados de Luis Machado — extraídos do PDF do perfil:
+/* Dados de Luis Machado — baseados no PDF do perfil:
    https://www.linkedin.com/in/luis-machado-a4b124327/
-   Campos não presentes no perfil ficam vazios de propósito. */
+   Edite os campos abaixo; o que ficar vazio não aparece no site. */
 
 window.PROFILE = {
   name: "Luis Machado",
   highlight: "Machado",
   initials: "LM",
-  title: "",
+  title: "Luis Machado | Compras Indiretos & Suporte em Informática",
   role: "Compras Indiretos | Técnico em Manutenção e Suporte em Informática | Cursando Engenharia da Computação",
-  bio: "",
-  avatar: "",            // Adicione "img/home/avatar.jpg" se quiser foto
+  bio: "Atuo com compras indiretos e suporte técnico em manutenção e informática, enquanto curso Engenharia da Computação. Baseado em Contagem, Minas Gerais.",
+  avatar: "",            // Ex.: "img/home/avatar.jpg" depois de adicionar a foto
   favicon: "",           // Gerado automaticamente com as iniciais LM
   accent: "#512BD4",     // Pode trocar pela cor preferida dele
   accentDim: "#9B4F96",
-  resumeUrl: "",
+  resumeUrl: "",         // ← COLE AQUI O LINK DO CURRÍCULO (Drive/PDF) quando tiver
   footerYear: 2026,
 
   socials: [
     { label: "LinkedIn", icon: "linkedin", url: "https://www.linkedin.com/in/luis-machado-a4b124327/" },
-    // { label: "GitHub", icon: "github", url: "https://github.com/usuario" },
+    { label: "GitHub", icon: "github", url: "https://github.com/luisinN13" },
     // { label: "E-mail", icon: "email", email: "email@exemplo.com", url: "" },
   ],
 
   about: {
     label: "Sobre mim",
-    title: "",
-    paragraphs: [],
+    title: "Entre a *tecnologia* e a *gestão*, construindo minha trajetória",
+    paragraphs: [
+      "Sou profissional atuante em compras indiretos e suporte técnico em manutenção e informática, com experiência em ambientes corporativos em Contagem, Minas Gerais.",
+      "Atualmente curso Engenharia da Computação no Centro Universitário Una, unindo a prática do dia a dia com a formação técnica para seguir evoluindo na área de tecnologia.",
+    ],
     stats: [],
   },
 
   skillsSection: { label: "Tecnologias", title: "Stack & Ferramentas" },
-  skills: [],
+  skills: [],            // Se ele mandar as ferramentas que usa, preenchemos aqui
 
   experienceSection: { label: "Carreira", title: "Experiência Profissional" },
   experience: [
@@ -39,7 +42,7 @@ window.PROFILE = {
       role: "Compras",
       company: "ELST Consultoria",
       location: "Contagem, Minas Gerais, Brasil",
-      bullets: [],
+      bullets: [],       // Podemos detalhar as atividades depois com a aprovação dele
     },
     {
       date: "Ago 2023 – Ago 2025 (2 anos 1 mês)",
@@ -66,7 +69,7 @@ window.PROFILE = {
   contact: {
     label: "Fale comigo",
     title: "Vamos trabalhar juntos?",
-    formspree: "",
-    email: "",
+    formspree: "",       // Cole aqui um endpoint do Formspree se quiser o formulário
+    email: "",           // Ou o e-mail dele, que aparece como link quando não há formulário
   },
 };
