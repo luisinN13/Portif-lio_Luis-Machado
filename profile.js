@@ -6,9 +6,9 @@ window.PROFILE = {
   name: "Luis Machado",
   highlight: "Machado",
   initials: "LM",
-  title: "Luis Machado | Compras Indiretos & Suporte em InformÃƒÂ¡tica",
-  role: "Compras Indiretos | TÃƒÂ©cnico em ManutenÃƒÂ§ÃƒÂ£o e Suporte em InformÃƒÂ¡tica | Cursando Engenharia da ComputaÃƒÂ§ÃƒÂ£o",
-  bio: "Atuo com compras indiretos e suporte tÃƒÂ©cnico em manutenÃƒÂ§ÃƒÂ£o e informÃƒÂ¡tica, enquanto curso Engenharia da ComputaÃƒÂ§ÃƒÂ£o. Baseado em Contagem, Minas Gerais.",
+  title: "Luis Machado | Compras Indiretos & Suporte em Informática",
+  role: "Compras Indiretos | Técnico em Manutenção e Suporte em Informática | Cursando Engenharia da Computação",
+  bio: "Atuo com compras indiretos e suporte técnico em manutenção e informática, enquanto curso Engenharia da Computação. Baseado em Contagem, Minas Gerais.",
   avatar: "",            // Ex.: "img/home/avatar.jpg" depois de adicionar a foto
   favicon: "",           // Gerado automaticamente com as iniciais LM
   accent: "#512BD4",     // Pode trocar pela cor preferida dele
